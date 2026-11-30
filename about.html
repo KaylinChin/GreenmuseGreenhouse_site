@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+
     <title>About Us | Green Muse Plant Nursery</title>
 
     <style>
@@ -30,9 +30,18 @@
         }
 
         .logo {
-            font-size: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 22px;
             font-weight: bold;
             color: #356b42;
+        }
+
+        .logo img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
         }
 
         nav a {
@@ -46,10 +55,10 @@
             color: #6b9b65;
         }
 
-        /* Hero Section */
+        /* Hero */
         .hero {
             background-color: #dcebd8;
-            padding: 75px 10%;
+            padding: 80px 10%;
             text-align: center;
         }
 
@@ -60,9 +69,9 @@
 
         .hero p {
             font-size: 18px;
-            max-width: 650px;
+            max-width: 700px;
             margin: auto;
-            line-height: 1.7;
+            line-height: 1.8;
         }
 
         /* Our Story */
@@ -70,7 +79,7 @@
             display: flex;
             align-items: center;
             gap: 50px;
-            padding: 70px 10%;
+            padding: 75px 10%;
         }
 
         .story img {
@@ -84,44 +93,95 @@
             flex: 1;
         }
 
-        .story-content h2 {
+        h2 {
             font-size: 32px;
             margin-bottom: 20px;
         }
 
-        .story-content p {
+        .story-content p,
+        .owner-content p {
             line-height: 1.8;
             margin-bottom: 15px;
         }
 
-        /* Mission Section */
+        /* Meet the Owner */
+        .owner {
+            background-color: #e6eee1;
+            padding: 75px 10%;
+            display: flex;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .owner img {
+            width: 320px;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .owner-content {
+            flex: 1;
+        }
+
+        .owner-content h2 {
+            color: #356b42;
+        }
+
+        .owner-content h3 {
+            margin-bottom: 20px;
+            font-size: 20px;
+            font-weight: normal;
+        }
+
+        /* Photo Gallery */
+        .gallery {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .gallery-intro {
+            max-width: 650px;
+            margin: 0 auto 35px;
+            line-height: 1.7;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Mission */
         .mission {
             background-color: #e6eee1;
             padding: 65px 10%;
             text-align: center;
         }
 
-        .mission h2 {
-            font-size: 32px;
-            margin-bottom: 20px;
-        }
-
         .mission p {
-            max-width: 750px;
+            max-width: 800px;
             margin: auto;
-            line-height: 1.8;
+            line-height: 1.9;
             font-size: 17px;
         }
 
         /* Why Choose Us */
         .why-us {
-            padding: 65px 8%;
+            padding: 70px 8%;
             text-align: center;
-        }
-
-        .why-us h2 {
-            font-size: 32px;
-            margin-bottom: 35px;
         }
 
         .features {
@@ -148,16 +208,11 @@
             line-height: 1.6;
         }
 
-        /* Bottom Section */
+        /* Closing */
         .closing {
             background: #dcebd8;
             padding: 55px 10%;
             text-align: center;
-        }
-
-        .closing h2 {
-            font-size: 30px;
-            margin-bottom: 15px;
         }
 
         .closing p {
@@ -189,6 +244,7 @@
 
         /* Mobile */
         @media (max-width: 700px) {
+
             header {
                 flex-direction: column;
                 gap: 15px;
@@ -203,34 +259,64 @@
                 font-size: 35px;
             }
 
-            .story {
+            .story,
+            .owner {
                 flex-direction: column;
+                text-align: center;
             }
 
             .story img {
                 width: 100%;
                 height: 280px;
             }
+
+            .owner img {
+                width: 100%;
+                max-width: 320px;
+                height: 350px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-grid img {
+                height: 180px;
+            }
         }
+
+        @media (max-width: 400px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
     </style>
 </head>
 
 <body>
 
-       <!-- Navigation -->
+    <!-- Navigation -->
     <header>
-        <div class="logo"> <img src="photos/logo.png" alt="">Green Muse Plant Nursery</div>
+
+        <div class="logo">
+            <img src="photos/logo.png" alt="Green Muse Logo">
+            Green Muse Plant Nursery
+        </div>
+
         <nav>
-            <uL>
-                <a title="Home" href="/home.html">Home</a>
-                <a title="About" href="/about.html">About</a>
-                <a title="Contacts" href="/contact.html">Contacts</a>
-                <a title="Plants" href="/plants.html">Plants</a>
-            </ul>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contacts</a>
+            <a href="plants.html">Plants</a>
         </nav>
+
     </header>
+
+
     <!-- Hero Section -->
     <section class="hero">
+
         <h1>Our Love for All Things Green</h1>
 
         <p>
@@ -238,16 +324,19 @@
             for plants inspires us to help you bring more beauty,
             nature, and life into your everyday spaces.
         </p>
+
     </section>
+
 
     <!-- Our Story -->
     <section class="story">
 
         <img
-            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800"
-            alt="Beautiful green trees and nature">
+            src="photos/our-story.jpg"
+            alt="Green plants and nature">
 
         <div class="story-content">
+
             <h2>Our Story</h2>
 
             <p>
@@ -269,27 +358,115 @@
                 or have a home full of greenery, we are happy
                 to be part of it!
             </p>
+
         </div>
 
     </section>
 
+
+    <!-- Meet the Owner -->
+    <section class="owner">
+
+        <img
+            src="photos/ballyroberts.JPG"
+            alt="Green Muse Plant Nursery owner">
+
+        <div class="owner-content">
+
+            <h2>Meet the Owner</h2>
+
+            <h3>Hi, I'm [Your Name]!</h3>
+
+            <p>
+                Welcome to Green Muse! I'm the person behind
+                this little nature-loving business.
+            </p>
+
+            <p>
+                My love for plants started with a passion for
+                nature and the happiness that greenery brings
+                into a home. When I finally had my own little space in a college dorm at MSU, I covered every surface with a new plant. Over time, my collection and passion grew into
+                Green Muse Plant Nursery.
+            </p>
+
+            <p>
+                I especially enjoy discovering unique houseplants,
+                learning about their care, and sharing my love
+                for plants with others. I find it rewarding to see a new leaf, a plant re-flower, and creating resilliant plants. 
+            </p>
+
+            <p>
+                Thank you for supporting my small business
+                and being part of the Green Muse community.
+                I'm so happy you're here!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Photo Gallery -->
+    <section class="gallery">
+
+        <h2>A Little Look Into Green Muse</h2>
+
+        <p class="gallery-intro">
+            A peek into our world of greenery! From beautiful
+            houseplants to our favorite finds, here are a few
+            moments from Green Muse.
+        </p>
+
+        <div class="gallery-grid">
+
+            <img src="photos/gallery1.jpg" alt="Houseplant collection">
+
+            <img src="photos/gallery2.jpg" alt="Beautiful tropical plant">
+
+            <img src="photos/gallery3.jpg" alt="Green plant leaves">
+
+            <img src="photos/gallery4.jpg" alt="Plant nursery">
+
+            <img src="photos/gallery5.jpg" alt="Indoor greenery">
+
+            <img src="photos/gallery6.jpg" alt="Favorite houseplants">
+
+        </div>
+
+    </section>
+
+
     <!-- Our Mission -->
     <section class="mission">
+
         <h2>Our Mission</h2>
 
         <p>
-            House plants can provide a connection to our natural world and bring a piece of the Earth into our every day lives.  
+            Houseplants can provide a connection to our natural
+            world and bring a piece of the Earth into our everyday
+            lives.
 
-            At Green Muse Plant Nursery, we believe everyone deserves the opportunity to experience the joy of growing plants.
+            At Green Muse Plant Nursery, we believe everyone
+            deserves the opportunity to experience the joy of
+            growing plants.
 
-            We offer a carefully selected collection of pest-free and fertilizer-free houseplants, ranging from elegant Orchids to unique Aroids and everything in between.
+            We offer a carefully selected collection of
+            pest-free and fertilizer-free houseplants, ranging
+            from elegant Orchids to unique Aroids and everything
+            in between.
 
-            Our goal is to inspire a deeper appreciation for nature, encourage plant care, and make bringing greenery into your home an enjoyable and rewarding experience.  
+            Our goal is to inspire a deeper appreciation for
+            nature, encourage plant care, and make bringing
+            greenery into your home an enjoyable and rewarding
+            experience.
         </p>
+
     </section>
+
 
     <!-- Why Choose Us -->
     <section class="why-us">
+
         <h2>Why Choose Green Muse?</h2>
 
         <div class="features">
@@ -319,10 +496,13 @@
             </div>
 
         </div>
+
     </section>
+
 
     <!-- Closing Section -->
     <section class="closing">
+
         <h2>Let's Grow Something Beautiful!</h2>
 
         <p>
@@ -333,12 +513,20 @@
         <a href="plants.html" class="btn">
             Explore Our Plants
         </a>
+
     </section>
+
 
     <!-- Footer -->
     <footer>
+
         <p>Contact us: greenmusegreenhouses@gmail.com</p>
-        <p>&copy; 2026 Green Muse Plant Nursery. All rights reserved.</p>
+
+        <p>
+            &copy; 2026 Green Muse Plant Nursery.
+            All rights reserved.
+        </p>
+
     </footer>
 
 </body>
