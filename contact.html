@@ -2,223 +2,510 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Green Muse Plant Nursery</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>Contact Us | Green Muse Plant Nursery</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f5f7f0;
-            color: #263d2b;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        /* Navigation */
-        header {
-            background-color: #ffffff;
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f0;
+    color: #263d2b;
+}
 
-        .logo {
-            font-size: 26px;
-            font-weight: bold;
-            color: #356b42;
-        }
+/* Navigation */
+header {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        nav a {
-            text-decoration: none;
-            color: #263d2b;
-            margin-left: 25px;
-            font-size: 15px;
-        }
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #356b42;
+}
 
-        nav a:hover {
-            color: #6b9b65;
-        }
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
 
-        /* Hero Section */
-        .hero {
-            min-height: 450px;
-            display: flex;
-            align-items: center;
-            padding: 60px 10%;
-            background: #dcebd8;
-        }
+nav a {
+    text-decoration: none;
+    color: #263d2b;
+    margin-left: 25px;
+    font-size: 15px;
+}
 
-        .hero-content {
-            max-width: 550px;
-        }
+nav a:hover {
+    color: #6b9b65;
+}
 
-        .hero h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
-        }
+/* Hero */
+.hero {
+    background: #dcebd8;
+    text-align: center;
+    padding: 65px 10%;
+}
 
-        .hero p {
-            font-size: 18px;
-            line-height: 1.6;
-            margin-bottom: 25px;
-        }
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
 
-        .btn {
-            display: inline-block;
-            background: #356b42;
-            color: white;
-            padding: 14px 28px;
-            text-decoration: none;
-            border-radius: 5px;
-        }
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
 
-        .btn:hover {
-            background: #254e30;
-        }
+/* Contact Layout */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 70px 8%;
+}
 
-        /* Featured Plants */
-        .featured {
-            padding: 60px 8%;
-            text-align: center;
-        }
+/* Contact Information */
+.contact-info {
+    flex: 1;
+    max-width: 350px;
+    padding-top: 20px;
+}
 
-        .featured h2 {
-            font-size: 32px;
-            margin-bottom: 35px;
-        }
+.contact-info h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
 
-        .plant-container {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-        }
+.contact-info p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
 
-        .plant-card {
-            background: white;
-            width: 250px;
-            padding: 15px;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-        }
+.info-card {
+    background: #e6eee1;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
 
-        .plant-card img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 7px;
-        }
+.info-card h3 {
+    color: #356b42;
+    margin-bottom: 8px;
+}
 
-        .plant-card h3 {
-            margin: 15px 0 8px;
-        }
+/* Form */
+.contact-form {
+    flex: 1.5;
+    max-width: 650px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
 
-        .plant-card p {
-            color: #66816a;
-            margin-bottom: 10px;
-        }
+.contact-form h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #356b42;
+}
 
-        /* About Section */
-        .about {
-            background: #e6eee1;
-            padding: 55px 10%;
-            text-align: center;
-        }
+.form-intro {
+    color: #68766a;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
 
-        .about h2 {
-            margin-bottom: 15px;
-            font-size: 30px;
-        }
+.form-group {
+    margin-bottom: 20px;
+}
 
-        .about p {
-            max-width: 650px;
-            margin: auto;
-            line-height: 1.7;
-        }
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
 
-        /* Footer */
-        footer {
-            background: #263d2b;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd8c8;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background: #fafcf8;
+    color: #263d2b;
+}
 
-        @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #6b9b65;
+    box-shadow: 0 0 4px rgba(107,155,101,0.3);
+}
 
-            nav a {
-                margin: 0 7px;
-                font-size: 13px;
-            }
+.form-group textarea {
+    height: 140px;
+    resize: vertical;
+}
 
-            .hero h1 {
-                font-size: 36px;
-            }
-        }
-    </style>
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #356b42;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #254e30;
+}
+
+/* Footer */
+footer {
+    background: #263d2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* Mobile */
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 450px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+</style>
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <div class="logo"> <img src="photos/logo.png" alt="">Green Muse Plant Nursery</div>
-        <nav>
-            <uL>
-                <a title="Home" href="/home.html">Home</a>
-                <a title="About" href="/about.html">About</a>
-                <a title="Contacts" href="/contact.html">Contacts</a>
-                <a title="Plants" href="/plants.html">Plants</a>
-            </ul>
-        </nav>
-    </header>
+<!-- Navigation -->
+<header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>Bring Nature Into Your Home</h1>
+    <div class="logo">
+        <img src="photos/logo.png" alt="Green Muse Logo">
+        Green Muse Plant Nursery
+    </div>
 
-            <p>
-                Discover beautiful indoor plants that brighten your
-                space and bring a little more nature into your life.
-            </p>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contacts</a>
+        <a href="plants.html">Plants</a>
+    </nav>
 
-            <a href="#plants" class="btn">Shop Plants</a>
+</header>
+
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <h1>Get in Touch 🌿</h1>
+
+    <p>
+        Have a question about our plants, need some plant care advice,
+        or interested in placing an order? We'd love to hear from you!
+        Send us a message and we'll be happy to help.
+    </p>
+
+</section>
+
+
+<!-- Contact Section -->
+<section class="contact-section">
+
+    <!-- Contact Information -->
+    <div class="contact-info">
+
+        <h2>Let's Talk Plants!</h2>
+
+        <p>
+            Whether you're a new plant parent or an experienced
+            collector, we're always happy to connect with fellow
+            plant lovers.
+        </p>
+
+        <div class="info-card">
+            <h3>📧 Email Us</h3>
+            <p>greenmusegreenhouses@gmail.com</p>
         </div>
-    </section>
 
-            <form
-  action="https://formspree.io/f/mwlojdkp"
-  method="POST"
->
-  <label>
-    Your email:
-    <input type="email" name="email">
-  </label>
-  <label>
-    Your message:
-    <textarea name="message"></textarea>
-  </label>
+        <div class="info-card">
+            <h3>🌱 Plant Questions</h3>
+            <p>
+                Need help choosing a plant or have questions
+                about plant care? We're here to help!
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>🪴 Stay Connected</h3>
+            <p>
+                We love hearing from our Green Muse community
+                and sharing our love for all things green.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- Contact Form -->
+    <form class="contact-form"
+          action="https://formsubmit.co/greenmusegreenhouses@gmail.com"
+          method="POST">
+
+        <h2>Send Us a Message</h2>
+
+        <p class="form-intro">
+            Fill out the form below and we'll get back to you!
+        </p>
+
+        <!-- FormSubmit Settings -->
+        <input type="hidden" name="_subject"
+               value="New Green Muse Website Inquiry!">
+
+        <input type="hidden" name="_template"
+               value="table">
+
+        <input type="hidden" name="_captcha"
+               value="true">
+
+        <!-- Name and Email -->
+        <div class="form-row">
+
+            <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="Name"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="Email"
+                       placeholder="Enter your email" required>
+            </div>
+
+        </div>
+
+        <!-- Reason for Contact -->
+        <div class="form-group">
+
+            <label for="reason">What can we help you with? *</label>
+
+            <select id="reason" name="Reason for Contact" required>
+
+                <option value="" disabled selected>
+                    Select an option
+                </option>
+
+                <option value="General Question">
+                    General Question
+                </option>
+
+                <option value="Plant Availability">
+                    Plant Availability
+                </option>
+
+                <option value="Plant Care Advice">
+                    Plant Care Advice
+                </option>
+
+                <option value="Order Inquiry">
+                    Order Inquiry
+                </option>
+
+                <option value="Custom Plant Request">
+                    Custom Plant Request
+                </option>
+
+                <option value="Wholesale Inquiry">
+                    Wholesale Inquiry
+                </option>
+
+                <option value="Other">
+                    Other
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- Plant Category -->
+        <div class="form-group">
+
+            <label for="plant">Which plants are you interested in?</label>
+
+            <select id="plant" name="Plant Interest">
+
+                <option value="" selected>
+                    Select a plant category
+                </option>
+
+                <option value="Orchids">Orchids</option>
+
+                <option value="Aroids">Aroids</option>
+
+                <option value="Philodendrons">Philodendrons</option>
+
+                <option value="Monsteras">Monsteras</option>
+
+                <option value="Anthuriums">Anthuriums</option>
+
+                <option value="Alocasias">Alocasias</option>
+
+                <option value="Other Houseplants">Other Houseplants</option>
+
+                <option value="Not Sure Yet">Not Sure Yet</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- Preferred Contact -->
+  <form class="contact-form"
+      action="https://formspree.io/f/mwlojdkp"
+      method="POST">
+
   <!-- your other form fields go here -->
   <button type="submit">Send</button>
-</form>
+
+
+        <div class="form-group">
+
+            <label for="contact-method">
+                Preferred Contact Method
+            </label>
+
+            <select id="contact-method" name="Preferred Contact Method">
+
+                <option value="Email">Email</option>
+
+                <option value="Phone">Phone</option>
+
+            </select>
+
         </div>
-    <!-- Footer -->
-    <footer id="contact">
-        <p>Contact us: greenmusegreenhouses@gmail.com</p>
-        <p>&copy; 2026 Green Muse Plant Nursery. All rights reserved.</p>
-    </footer>
+
+
+        <!-- Subject -->
+        <div class="form-group">
+
+            <label for="subject">Subject</label>
+
+            <input type="text" id="subject" name="Subject"
+                   placeholder="What is your message about?">
+
+        </div>
+
+
+        <!-- Message -->
+        <div class="form-group">
+
+            <label for="message">Your Message *</label>
+
+            <textarea id="message" name="Message"
+                placeholder="Tell us how we can help..."
+                required></textarea>
+
+        </div>
+
+
+        <!-- Submit -->
+        <button type="submit" class="submit-btn">
+            Send Message 🌿
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- Footer -->
+<footer>
+
+    <p>Contact us: greenmusegreenhouses@gmail.com</p>
+
+    <p>
+        &copy; 2026 Green Muse Plant Nursery.
+        All rights reserved.
+    </p>
+
+</footer>
 
 </body>
 </html>
+
+
